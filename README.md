@@ -1,0 +1,2 @@
+# doc-quick
+small utilities
